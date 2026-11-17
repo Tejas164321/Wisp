@@ -251,4 +251,4 @@ For multiple instances, use a shared Redis database and a Socket.IO setup that s
 
 ## License
 
-No license file is currently included, so the repository is all rights reserved by default. To allow others to use it, add a `LICENSE` file, for example MIT...
+No license file is currently included, so the repository is all rights reserved by default. To allow others to use it, add a `LICENSE` file, for example MIT.
