@@ -21,7 +21,7 @@
 
 Wisp lets anyone jump into a chat in seconds. Your nickname is generated in the browser, you create or join a four-digit room, and you talk with text or meme audio. Rooms expire after 24 hours and messages after 3 hours, so conversations disappear on their own.
 
-It can be installed as a PWA and works without Redis for local development.
+It can be installed as a PWA and works without Redis for local development...
 
 ---
 
