@@ -245,7 +245,7 @@ For multiple instances, use a shared Redis database and a Socket.IO setup that s
 - Do not share secrets or sensitive personal information in rooms.
 - Keep Redis and VAPID credentials on the server.
 - External audio URLs are validated to reduce SSRF and unsafe media risks, but provider availability can change.
-- Check each meme-audio provider's terms and licensing before production use.
+- Check each meme-audio provider's terms and licensing before production use...
 
 ---
 
